@@ -1,0 +1,23 @@
+Wrote to /tmp/compat-test/package.json:
+
+{
+  "name": "compat-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
+
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'commander@15.1.0',
+npm WARN EBADENGINE   required: { node: '>=22.12.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+
+up to date in 275ms

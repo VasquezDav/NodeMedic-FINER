@@ -1,0 +1,19 @@
+﻿package,version,node_requirement,baseline_node,dependency_resolution,engine_warning,engine_error,exit_code,runtime_seconds
+express,5.3.0,>= 18,15.5.0,Failed - unsupported engine,False,True,1,7.81
+lodash,4.18.1,unspecified,15.5.0,Success,False,False,0,1.26
+axios,1.21.1,unspecified,15.5.0,Success,False,False,0,1.5
+moment,2.31.0,*,15.5.0,Success,False,False,0,0.96
+shelljs,0.10.0,>=18,15.5.0,Failed - unsupported engine,False,True,1,1.85
+handlebars,4.7.10,>=0.4.7,15.5.0,Success,False,False,0,1.11
+ejs,7.0.2,>=0.12.18,15.5.0,Success,False,False,0,1.13
+webpack,5.113.0,>=10.13.0,15.5.0,Failed - unsupported engine,False,True,1,2.19
+gulp,5.0.1,>=10.13.0,15.5.0,Success,False,False,0,3.91
+typescript,7.0.2,>=16.20.0,15.5.0,Failed - unsupported engine,False,True,1,1.22
+commander,15.1.0,>=22.12.0,15.5.0,Failed - unsupported engine,False,True,1,0.92
+fs-extra,11.4.1,>=14.14,15.5.0,Success,False,False,0,1.03
+chalk,6.0.1,>=22,15.5.0,Failed - unsupported engine,False,True,1,0.89
+semver,5.7.3,unspecified,15.5.0,Success,False,False,0,0.87
+glob,15.0.0,20 || >=22,15.5.0,Failed - unsupported engine,False,True,1,1.23
+dotenv,18.0.10,>=12,15.5.0,Success,False,False,0,0.93
+jsonwebtoken,9.0.3,>=12,15.5.0,Success,False,False,0,1.31
+fastify,5.12.8,unspecified,15.5.0,Failed - unsupported engine,False,True,1,1.71

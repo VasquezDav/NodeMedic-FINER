@@ -1,0 +1,191 @@
+﻿package,version,node_requirement,baseline_node,dependency_resolution,engine_warning,exit_code,runtime_seconds
+@agentclientprotocol/claude-agent-acp,0.114.0,>=22,15.5.0,Success with engine warnings,True,0,4.84
+@ai-sdk/amazon-bedrock,5.0.152,>=22,15.5.0,Success with engine warnings,True,0,2.46
+@ai-sdk/anthropic,4.0.113,>=22,15.5.0,Success with engine warnings,True,0,2.16
+@ai-sdk/azure,4.0.135,>=22,15.5.0,Success with engine warnings,True,0,3.09
+@ai-sdk/gateway,3.0.246,>=18,15.5.0,Success with engine warnings,True,0,2.07
+@ai-sdk/google,4.0.130,>=22,15.5.0,Success with engine warnings,True,0,2.07
+@ai-sdk/google-vertex,5.0.151,>=22,15.5.0,Success with engine warnings,True,0,2.71
+@ai-sdk/openai,4.0.127,>=22,15.5.0,Success with engine warnings,True,0,2.12
+@ai-sdk/react,4.0.192,>=22,15.5.0,Success with engine warnings,True,0,3.01
+@ai-sdk/xai,5.0.54,>=22,15.5.0,Success with engine warnings,True,0,2.47
+@algolia/client-common,5.65.1,>= 14.0.0,15.5.0,Success,False,0,1.64
+@algolia/requester-node-http,5.65.1,>= 14.0.0,15.5.0,Success,False,0,1.73
+@ampproject/remapping,2.3.0,>=6.0.0,15.5.0,Success,False,0,1.8
+@angular/compiler,22.3.2,^22.22.3 || ^24.15.0 || >=26.0.0,15.5.0,Success with engine warnings,True,0,1.79
+@angular/compiler-cli,22.3.2,^22.22.3 || ^24.15.0 || >=26.0.0,15.5.0,Success with engine warnings,True,0,3.48
+@angular/core,22.3.2,^22.22.3 || ^24.15.0 || >=26.0.0,15.5.0,Success with engine warnings,True,0,2.17
+@angular/router,22.3.2,^22.22.3 || ^24.15.0 || >=26.0.0,15.5.0,Success with engine warnings,True,0,2.41
+@antfu/ni,30.6.0,>=20.19.0,15.5.0,Success with engine warnings,True,0,1.9
+@anthropic-ai/sdk,1.16.0,unspecified,15.5.0,Success with engine warnings,True,0,2.08
+@anthropic-ai/vertex-sdk,1.1.4,unspecified,15.5.0,Success with engine warnings,True,0,2.57
+@appium/logger,3.0.0,^22.22.2 || ^24.15.0 || >=26.0.0,15.5.0,Success with engine warnings,True,0,1.73
+@astrojs/language-server,2.17.3,unspecified,15.5.0,Success with engine warnings,True,0,3.55
+@astrojs/telemetry,3.4.2,>=22.23.4,15.5.0,Success with engine warnings,True,0,1.73
+@atlaskit/tokens,20.15.0,unspecified,15.5.0,Success,False,0,2.9
+@auth/core,0.41.3,unspecified,15.5.0,Success,False,0,2.26
+@aws-cdk/asset-awscli-v1,2.2.297,unspecified,15.5.0,Success,False,0,2.31
+@aws-cdk/cloud-assembly-schema,55.7.0,>= 18.0.0,15.5.0,Success with engine warnings,True,0,2.61
+@aws-sdk/checksums,3.1002.7,>=20.0.0,15.5.0,Success with engine warnings,True,0,2.31
+@aws-sdk/lib-dynamodb,3.1183.0,>=20.0.0,15.5.0,Success with engine warnings,True,0,2.94
+@aws-sdk/types,3.975.1,>=20.0.0,15.5.0,Success with engine warnings,True,0,1.83
+@aws-sdk/xml-builder,3.972.43,>=20.0.0,15.5.0,Success with engine warnings,True,0,1.74
+@azure/core-http-compat,2.5.0,>=22.0.0,15.5.0,Success with engine warnings,True,0,2.33
+@azure/keyvault-common,2.1.1,>=22.0.0,15.5.0,Success with engine warnings,True,0,2.58
+@azure/opentelemetry-instrumentation-azure-sdk,1.0.0,>=20.0.0,15.5.0,Success with engine warnings,True,0,2.67
+@babel/compat-data,8.1.2,^22.18.0 || >=24.11.0,15.5.0,Success with engine warnings,True,0,1.81
+@babel/helper-environment-visitor,7.24.7,>=6.9.0,15.5.0,Success,False,0,1.65
+@babel/helper-function-name,7.24.7,>=6.9.0,15.5.0,Success,False,0,1.91
+@babel/helper-module-imports,8.0.0,^22.18.0 || >=24.11.0,15.5.0,Success with engine warnings,True,0,2.18
+@babel/helper-module-transforms,7.29.16,>=6.9.0,15.5.0,Success with engine warnings,True,0,2.78
+@babel/plugin-bugfix-safari-rest-destructuring-rhs-array,7.29.13,>=6.9.0,15.5.0,Success with engine warnings,True,0,2.87
+@babel/plugin-syntax-flow,8.0.1,^22.18.0 || >=24.11.0,15.5.0,Success with engine warnings,True,0,2.85
+@babel/plugin-syntax-import-assertions,7.29.7,>=6.9.0,15.5.0,Success with engine warnings,True,0,2.93
+@babel/plugin-syntax-import-attributes,7.29.7,>=6.9.0,15.5.0,Success with engine warnings,True,0,2.81
+@babel/plugin-transform-block-scoped-functions,8.0.1,^22.18.0 || >=24.11.0,15.5.0,Success with engine warnings,True,0,2.74
+@babel/plugin-transform-class-properties,8.0.1,^22.18.0 || >=24.11.0,15.5.0,Success with engine warnings,True,0,2.98
+@babel/plugin-transform-dotall-regex,8.0.1,^22.18.0 || >=24.11.0,15.5.0,Success with engine warnings,True,0,3.15
+@babel/plugin-transform-react-constant-elements,8.1.4,^22.18.0 || >=24.11.0,15.5.0,Success with engine warnings,True,0,2.78
+@babel/traverse,7.29.16,>=6.9.0,15.5.0,Success,False,0,2.2
+@base44/vite-plugin,1.0.56,unspecified,15.5.0,Success,False,0,2.4
+@better-auth/core,1.7.29,unspecified,15.5.0,Success with engine warnings,True,0,2.2
+@biomejs/biome,2.6.9,>=14.21.3,15.5.0,Success,False,0,1.86
+@bundled-es-modules/cookie,2.0.1,unspecified,15.5.0,Success,False,0,1.67
+@bundled-es-modules/tough-cookie,0.1.6,unspecified,15.5.0,Success,False,0,1.87
+@capacitor/android,9.0.0,unspecified,15.5.0,Success,False,0,1.87
+@capacitor/app,9.0.2,unspecified,15.5.0,Success,False,0,2.31
+@capacitor/cli,9.0.0,>=24.0.0,15.5.0,Success with engine warnings,True,0,4.26
+@capacitor/core,9.0.0,unspecified,15.5.0,Success,False,0,1.89
+@capacitor/ios,9.0.0,unspecified,15.5.0,Success,False,0,2.03
+@changesets/get-dependents-graph,3.0.1,^22.11 || ^24 || >=26,15.5.0,Success with engine warnings,True,0,1.82
+@changesets/read,1.1.0,^22.11 || ^24 || >=26,15.5.0,Success with engine warnings,True,0,2.18
+@ckeditor/ckeditor5-core,49.2.0,unspecified,15.5.0,Success,False,0,2.94
+@ckeditor/ckeditor5-engine,49.2.0,unspecified,15.5.0,Success,False,0,2.71
+@clack/prompts,1.9.0,>= 20.12.0,15.5.0,Success with engine warnings,True,0,1.84
+@clerk/shared,4.50.0,>=20.9.0,15.5.0,Success with engine warnings,True,0,2.17
+@cloudflare/vitest-pool-workers,0.23.0,unspecified,15.5.0,Success with engine warnings,True,0,5.64
+@codemirror/autocomplete,6.20.4,unspecified,15.5.0,Success,False,0,2.02
+@codemirror/commands,6.11.2,unspecified,15.5.0,Success,False,0,2.09
+@codemirror/lang-cpp,6.0.3,unspecified,15.5.0,Success,False,0,1.98
+@codemirror/lang-css,6.3.1,unspecified,15.5.0,Success,False,0,2.13
+@codemirror/lang-html,6.4.12,unspecified,15.5.0,Success,False,0,2.23
+@codemirror/lang-java,6.0.2,unspecified,15.5.0,Success,False,0,2.26
+@codemirror/lang-javascript,6.2.5,unspecified,15.5.0,Success,False,0,2.0
+@codemirror/lang-json,6.0.2,unspecified,15.5.0,Success,False,0,2.1
+@codemirror/lang-markdown,6.5.3,unspecified,15.5.0,Success,False,0,2.12
+@codemirror/lang-php,6.0.2,unspecified,15.5.0,Success,False,0,2.06
+@codemirror/lang-python,6.2.1,unspecified,15.5.0,Success,False,0,2.01
+@codemirror/lang-rust,6.0.2,unspecified,15.5.0,Success,False,0,2.02
+@codemirror/lang-sql,6.10.0,unspecified,15.5.0,Success,False,0,1.98
+@codemirror/language,6.13.1,unspecified,15.5.0,Success,False,0,1.97
+@codemirror/lang-xml,6.1.0,unspecified,15.5.0,Success,False,0,2.03
+@codemirror/lang-yaml,6.1.3,unspecified,15.5.0,Success,False,0,2.09
+@codemirror/legacy-modes,6.5.5,unspecified,15.5.0,Success,False,0,1.66
+@codemirror/lint,6.9.8,unspecified,15.5.0,Success,False,0,1.87
+@codemirror/search,6.7.3,unspecified,15.5.0,Success,False,0,1.82
+@codemirror/state,6.7.6,unspecified,15.5.0,Success,False,0,1.61
+@codemirror/theme-one-dark,6.1.3,unspecified,15.5.0,Success,False,0,1.92
+@codemirror/view,6.44.2,unspecified,15.5.0,Success,False,0,1.94
+@contentful/rich-text-types,17.2.7,>=20.0.0,15.5.0,Success with engine warnings,True,0,1.57
+@csstools/postcss-alpha-function,2.0.18,>=20.19.0,15.5.0,Success with engine warnings,True,0,2.13
+@csstools/postcss-color-function,5.0.17,>=20.19.0,15.5.0,Success with engine warnings,True,0,2.05
+@csstools/postcss-color-function-display-p3-linear,2.0.17,>=20.19.0,15.5.0,Success with engine warnings,True,0,2.14
+@csstools/postcss-color-mix-function,4.0.17,>=20.19.0,15.5.0,Success with engine warnings,True,0,1.96
+@csstools/postcss-color-mix-variadic-function-arguments,2.0.17,>=20.19.0,15.5.0,Success with engine warnings,True,0,2.05
+@csstools/postcss-ic-unit,5.0.6,>=20.19.0,15.5.0,Success with engine warnings,True,0,1.9
+@csstools/postcss-light-dark-function,3.0.9,>=20.19.0,15.5.0,Success with engine warnings,True,0,2.13
+@csstools/postcss-logical-resize,4.0.0,>=20.19.0,15.5.0,Success with engine warnings,True,0,1.83
+@csstools/postcss-media-minmax,3.0.9,>=20.19.0,15.5.0,Success with engine warnings,True,0,2.01
+@csstools/postcss-position-area-property,2.0.0,>=20.19.0,15.5.0,Success with engine warnings,True,0,1.85
+@csstools/postcss-random-function,4.0.6,>=20.19.0,15.5.0,Success with engine warnings,True,0,1.92
+@csstools/postcss-relative-color-syntax,4.0.17,>=20.19.0,15.5.0,Success with engine warnings,True,0,2.02
+@csstools/postcss-scope-pseudo-class,5.0.0,>=20.19.0,15.5.0,Success with engine warnings,True,0,1.92
+@csstools/postcss-unset-value,5.0.0,>=20.19.0,15.5.0,Success with engine warnings,True,0,1.8
+@cucumber/cucumber,13.3.0,22 || 24 || >=26,15.5.0,Success with engine warnings,True,0,3.5
+@datadog/browser-logs,7.19.0,unspecified,15.5.0,Success,False,0,1.91
+@dependents/detective-less,6.0.1,>=20.19.0 || >=22.12.0,15.5.0,Success with engine warnings,True,0,2.04
+@discoveryjs/json-ext,1.1.0,>=14.17.0,15.5.0,Success,False,0,1.69
+@docsearch/react,5.2.0,unspecified,15.5.0,Success with engine warnings,True,0,4.51
+@dotenvx/dotenvx,0.4.17,>=20,15.5.0,Success with engine warnings,True,0,2.37
+@dual-bundle/import-meta-resolve,4.2.1,unspecified,15.5.0,Success,False,0,1.61
+@edge-runtime/ponyfill,4.0.0,>=18,15.5.0,Success with engine warnings,True,0,1.65
+@elastic/elasticsearch,9.5.1,>=22,15.5.0,Success with engine warnings,True,0,2.26
+@electron/rebuild,4.2.1,>=22.12.0,15.5.0,Success with engine warnings,True,0,3.67
+@emoji-mart/data,1.2.1,unspecified,15.5.0,Success,False,0,1.74
+@emotion/babel-plugin,11.13.5,unspecified,15.5.0,Success,False,0,3.03
+@emotion/css,11.13.5,unspecified,15.5.0,Success,False,0,3.16
+@envelop/core,6.0.1,>=22.15.0,15.5.0,Success with engine warnings,True,0,2.09
+@esbuild/aix-ppc64,0.28.2,>=18,15.5.0,Failed,True,1,1.95
+@esbuild/android-arm64,0.28.2,>=18,15.5.0,Failed,True,1,1.51
+@esbuild/darwin-arm64,0.28.2,>=18,15.5.0,Failed,True,1,1.55
+@esbuild/darwin-x64,0.28.2,>=18,15.5.0,Failed,True,1,1.55
+@esbuild/freebsd-arm64,0.28.2,>=18,15.5.0,Failed,True,1,1.83
+@esbuild/freebsd-x64,0.28.2,>=18,15.5.0,Failed,True,1,1.65
+@esbuild/linux-arm,0.28.2,>=18,15.5.0,Failed,True,1,1.56
+@esbuild/linux-arm64,0.28.2,>=18,15.5.0,Failed,True,1,1.64
+@esbuild/linux-ia32,0.28.2,>=18,15.5.0,Failed,True,1,1.6
+@esbuild/linux-loong64,0.28.2,>=18,15.5.0,Failed,True,1,1.58
+@esbuild/linux-mips64el,0.28.2,>=18,15.5.0,Failed,True,1,1.83
+@esbuild/linux-ppc64,0.28.2,>=18,15.5.0,Failed,True,1,1.56
+@esbuild/linux-riscv64,0.28.2,>=18,15.5.0,Failed,True,1,1.61
+@esbuild/linux-s390x,0.28.2,>=18,15.5.0,Failed,True,1,1.54
+@esbuild/linux-x64,0.28.2,>=18,15.5.0,Success with engine warnings,True,0,1.64
+@esbuild/netbsd-arm64,0.28.2,>=18,15.5.0,Failed,True,1,1.63
+@esbuild/netbsd-x64,0.28.2,>=18,15.5.0,Failed,True,1,1.55
+@esbuild/openbsd-arm64,0.28.2,>=18,15.5.0,Failed,True,1,1.55
+@esbuild/openbsd-x64,0.28.2,>=18,15.5.0,Failed,True,1,1.59
+@esbuild/sunos-x64,0.28.2,>=18,15.5.0,Failed,True,1,1.59
+@esbuild/win32-arm64,0.28.2,>=18,15.5.0,Failed,True,1,1.53
+@esbuild/win32-ia32,0.28.2,>=18,15.5.0,Failed,True,1,1.51
+@esbuild/win32-x64,0.28.2,>=18,15.5.0,Failed,True,1,1.52
+@eslint/eslintrc,3.3.7,^18.18.0 || ^20.9.0 || >=21.1.0,15.5.0,Success with engine warnings,True,0,2.18
+@eslint-react/ast,5.30.7,>=20.19.0,15.5.0,Success with engine warnings,True,0,5.63
+@eslint-react/core,5.30.7,>=20.19.0,15.5.0,Success with engine warnings,True,0,5.97
+@eslint-react/var,5.30.7,>=20.19.0,15.5.0,Success with engine warnings,True,0,5.62
+@ethereumjs/rlp,10.1.3,>=20,15.5.0,Success with engine warnings,True,0,1.6
+@ethereumjs/tx,10.1.3,>=20,15.5.0,Success with engine warnings,True,0,1.84
+@ethersproject/keccak256,5.8.0,unspecified,15.5.0,Success,False,0,1.85
+@ethersproject/pbkdf2,5.8.0,unspecified,15.5.0,Success,False,0,2.01
+@ethersproject/sha2,5.8.0,unspecified,15.5.0,Success,False,0,1.93
+@ethersproject/signing-key,5.8.0,unspecified,15.5.0,Success,False,0,1.86
+@expo/cli,58.1.22,unspecified,15.5.0,Success with engine warnings,True,0,12.06
+@expo/config,58.0.13,unspecified,15.5.0,Success with engine warnings,True,0,3.76
+@expo/config-types,58.0.3,unspecified,15.5.0,Success,False,0,1.63
+@expo/json-file,11.2.1,unspecified,15.5.0,Success,False,0,1.92
+@expo/metro-config,58.0.24,unspecified,15.5.0,Success with engine warnings,True,0,7.69
+@expo/prebuild-config,58.0.21,unspecified,15.5.0,Success with engine warnings,True,0,4.35
+@expo/sudo-prompt,9.3.2,unspecified,15.5.0,Success,False,0,1.63
+@fast-csv/format,5.0.8,unspecified,15.5.0,Success,False,0,1.54
+@fastify/accept-negotiator,2.1.3,unspecified,15.5.0,Success,False,0,1.63
+@fastify/ajv-compiler,4.0.8,unspecified,15.5.0,Success,False,0,1.81
+@fastify/deepmerge,3.2.4,unspecified,15.5.0,Success,False,0,1.51
+@fastify/fast-json-stringify-compiler,5.2.0,unspecified,15.5.0,Success,False,0,1.99
+@fastify/formbody,9.0.2,unspecified,15.5.0,Success,False,0,1.82
+@fastify/proxy-addr,5.1.3,unspecified,15.5.0,Success,False,0,1.77
+@firebase/ai,3.1.0,>=24.12.0,15.5.0,Success with engine warnings,True,0,2.97
+@firebase/analytics-compat,0.2.32,unspecified,15.5.0,Success with engine warnings,True,0,3.67
+@firebase/app,0.16.7,>=24.12.0,15.5.0,Success with engine warnings,True,0,2.57
+@firebase/app-check,0.13.2,>=24.12.0,15.5.0,Success with engine warnings,True,0,3.27
+@firebase/app-compat,0.5.23,>=24.12.0,15.5.0,Success with engine warnings,True,0,3.32
+@firebase/auth,1.13.11,>=24.12.0,15.5.0,Success with engine warnings,True,0,3.37
+@firebase/database,1.1.6,>=24.12.0,15.5.0,Success with engine warnings,True,0,3.13
+@firebase/database-compat,2.1.8,>=24.12.0,15.5.0,Success with engine warnings,True,0,3.25
+@firebase/firestore,4.20.0,>=24.12.0,15.5.0,Success with engine warnings,True,0,4.17
+@firebase/firestore-compat,0.4.18,>=24.12.0,15.5.0,Success with engine warnings,True,0,4.97
+@firebase/functions,0.14.0,>=20.0.0,15.5.0,Success with engine warnings,True,0,3.11
+@firebase/installations-compat,0.2.24,unspecified,15.5.0,Success with engine warnings,True,0,3.52
+@firebase/logger,0.5.2,>=20.0.0,15.5.0,Success with engine warnings,True,0,1.9
+@firebase/messaging,0.13.3,unspecified,15.5.0,Success with engine warnings,True,0,3.26
+@firebase/messaging-compat,0.2.30,unspecified,15.5.0,Success with engine warnings,True,0,3.64
+@firebase/performance-compat,0.2.27,unspecified,15.5.0,Success with engine warnings,True,0,3.48
+@firebase/remote-config,0.10.0,unspecified,15.5.0,Success with engine warnings,True,0,3.2
+@firebase/remote-config-compat,0.2.31,unspecified,15.5.0,Success with engine warnings,True,0,4.36
+@firebase/storage,0.14.6,>=24.12.0,15.5.0,Success with engine warnings,True,0,3.11
+@firebase/storage-compat,0.4.6,>=24.12.0,15.5.0,Success with engine warnings,True,0,3.53
+@firebase/webchannel-wrapper,1.0.7,unspecified,15.5.0,Success,False,0,2.02
+@floating-ui/dom,1.8.0,unspecified,15.5.0,Success,False,0,1.79
+@fontsource/inter,5.3.0,unspecified,15.5.0,Success,False,0,1.61
+@fontsource-variable/inter,5.3.0,unspecified,15.5.0,Success,False,0,1.53
+@fortawesome/fontawesome-common-types,7.3.1,>=6,15.5.0,Success,False,0,1.52
+@fortawesome/fontawesome-free,7.3.1,>=6,15.5.0,Success,False,0,1.51
+@fortawesome/fontawesome-svg-core,7.3.1,>=6,15.5.0,Success,False,0,1.64

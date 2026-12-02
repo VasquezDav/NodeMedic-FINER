@@ -1,0 +1,112 @@
+Wrote to /tmp/compat-test/package.json:
+
+{
+  "name": "compat-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
+
+npm WARN ERESOLVE overriding peer dependency
+npm WARN Found: @opentelemetry/api@1.10.0
+npm WARN node_modules/@opentelemetry/api
+npm WARN   @opentelemetry/api@"^1.9.0" from @azure/opentelemetry-instrumentation-azure-sdk@1.0.0
+npm WARN   node_modules/@azure/opentelemetry-instrumentation-azure-sdk
+npm WARN     @azure/opentelemetry-instrumentation-azure-sdk@"1.0.0" from the root project
+npm WARN 
+npm WARN Could not resolve dependency:
+npm WARN peer @opentelemetry/api@">=1.0.0 <1.10.0" from @opentelemetry/core@2.12.1
+npm WARN node_modules/@opentelemetry/core
+npm WARN   @opentelemetry/core@"^2.0.0" from @azure/opentelemetry-instrumentation-azure-sdk@1.0.0
+npm WARN   node_modules/@azure/opentelemetry-instrumentation-azure-sdk
+npm WARN ERESOLVE overriding peer dependency
+npm WARN Found: @opentelemetry/api@1.10.0
+npm WARN node_modules/@opentelemetry/api
+npm WARN   @opentelemetry/api@"^1.9.0" from @azure/opentelemetry-instrumentation-azure-sdk@1.0.0
+npm WARN   node_modules/@azure/opentelemetry-instrumentation-azure-sdk
+npm WARN     @azure/opentelemetry-instrumentation-azure-sdk@"1.0.0" from the root project
+npm WARN 
+npm WARN Could not resolve dependency:
+npm WARN peer @opentelemetry/api@">=1.0.0 <1.10.0" from @opentelemetry/sdk-trace-web@2.12.0
+npm WARN node_modules/@opentelemetry/sdk-trace-web
+npm WARN   @opentelemetry/sdk-trace-web@"^2.0.0" from @azure/opentelemetry-instrumentation-azure-sdk@1.0.0
+npm WARN   node_modules/@azure/opentelemetry-instrumentation-azure-sdk
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@azure/opentelemetry-instrumentation-azure-sdk@1.0.0',
+npm WARN EBADENGINE   required: { node: '>=20.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@azure/core-tracing@1.4.0',
+npm WARN EBADENGINE   required: { node: '>=22.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@azure/logger@1.4.0',
+npm WARN EBADENGINE   required: { node: '>=22.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@opentelemetry/core@2.12.1',
+npm WARN EBADENGINE   required: { node: '^18.19.0 || >=20.6.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@opentelemetry/instrumentation@0.211.0',
+npm WARN EBADENGINE   required: { node: '^18.19.0 || >=20.6.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@opentelemetry/sdk-trace-web@2.12.0',
+npm WARN EBADENGINE   required: { node: '^18.19.0 || >=20.6.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@typespec/ts-http-runtime@0.3.11',
+npm WARN EBADENGINE   required: { node: '>=22.0.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@opentelemetry/core@2.12.0',
+npm WARN EBADENGINE   required: { node: '^18.19.0 || >=20.6.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@opentelemetry/sdk-trace-base@2.12.0',
+npm WARN EBADENGINE   required: { node: '^18.19.0 || >=20.6.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@opentelemetry/core@2.12.0',
+npm WARN EBADENGINE   required: { node: '^18.19.0 || >=20.6.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@opentelemetry/resources@2.12.0',
+npm WARN EBADENGINE   required: { node: '^18.19.0 || >=20.6.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@opentelemetry/sdk-trace@2.12.0',
+npm WARN EBADENGINE   required: { node: '^18.19.0 || >=20.6.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@opentelemetry/core@2.12.0',
+npm WARN EBADENGINE   required: { node: '^18.19.0 || >=20.6.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: '@opentelemetry/core@2.12.0',
+npm WARN EBADENGINE   required: { node: '^18.19.0 || >=20.6.0' },
+npm WARN EBADENGINE   current: { node: 'v15.5.0', npm: '7.3.0' }
+npm WARN EBADENGINE }
+
+up to date in 2s
